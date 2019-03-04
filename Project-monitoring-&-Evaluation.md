@@ -8,4 +8,4 @@ Ans:: users might not be able to articulate exactly what they want, so often itâ
 Ans:: Some potential barriers are Time, Budget, Lack of strategic planning and a vision, Knowledge,experience and skills, Inadequate sales and marketing activity.
 
 ## What methods and techniques will be used for overcoming potential barriers to success?
-Ans:: 
+Ans:: #A strategic plan and vision for the business is a critical starting point for growing your business. #Budget is often the most important factor for many projects. We should always know where we stand in terms of money spent. #proper using of time is also used for overcoming these barriers.
