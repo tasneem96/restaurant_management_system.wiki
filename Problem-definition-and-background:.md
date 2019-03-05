@@ -20,9 +20,10 @@ ans::
 3. what will happen if the delivery boy lost his way?
 4.what will happen if wrong route is shown?
 5.what are the impacts if the user don't get their preferable foods? 
-##What are the main constraints and barriers in solving this problem or answering this question?
+
+## What are the main constraints and barriers in solving this problem or answering this question?
 ans::
 yes,Our product will solve the problem by improving the collaboration with the clients.By doing this we can know what the client's need.and we also have to know that what is the educational qualification of our clients.
 
-##Who and what organizations are the key players concerning this problem?
+## Who and what organizations are the key players concerning this problem?
 ans:Our non technical delegates and  owner of the Restaurant . 
