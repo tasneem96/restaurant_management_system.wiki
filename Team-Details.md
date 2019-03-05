@@ -1,4 +1,8 @@
 ## Team makeup 
-Ans:: Admin, user, staff like delivery boy, chef, service boy etc.
-## communication plan 
-Ans:: via phone, online, offline etc. Using google map, checking nearest point is also another part of communication.
+Ans:: Team Manager: Tanzim Mahfuz
+Team member1: Tasneem Farhana
+Team member2: Qudrat-A-Elahee
+
+
+## Communication plan 
+Ans:: via phone, online(Github, Slack, Trello, Toggl). 
