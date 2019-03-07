@@ -1,1 +1,1 @@
-Welcome to the restaurant_management_system wiki!
+[erd](https://github.com/tasneem96/restaurant_management_system/upload/master)
