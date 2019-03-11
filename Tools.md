@@ -10,7 +10,6 @@
        * Synchronize easily with Ant or Maven to run tests as part of continuous integration<br>
        * It is possible to run test cases on applications that are pre-installed<br>
        * It can get code coverage for Robotium tests<br>
-       
        <h5>Disadvantages</h5>
         * Robotium can not handle Flash or Web components<br>
         * Handles only one application at a time<br>
@@ -19,6 +18,24 @@
         * Robotium Can not interact with Status Bar Notifications - ie pull down the Notification area and click on a 
           specified Notification<br>
         * Can be a bit slow, especially running on older devices<br><br>
+        <h4><i> Appium</h4>
+       <h5>Advantages</h5>
+        * Due to the use of standard automation APIs on all platforms, we don't have to modify or recompile the app in 
+          any way<br>
+        * We can use any web-driver compatible language (Java, Objective-C, JavaScript) to write test case<br>
+        * WE can use any testing framework<br>
+        * Easy to setup on a different platform<br>
+        * Supports various languages like Ruby, Java, PHP, Node, Python<br>
+        * It does not require anything to be installed on the device<br>
+        * We can still use Selenium Webdriver JSON wire protocol<br>
+        * We don't have to re-compile mobile app on a different platform<br>
+        * With the help of Java, it can be integrated with other tools<br>
+       <h5>Disadvantages</h5>
+       * The testing of those android that are lower than 4.2 is not allowed<br>
+       * Appium has limited support for hybrid app testing<br> 
+       * Itt is not possible to test the action that allows switching of applications from native to web app and from web 
+         app to native<br>
+       * There is no support that will allow to run Appium inspector on Microsoft windows<br>
       <li>Tools for Continuous Integration</li>
     </ul>
   </li>
