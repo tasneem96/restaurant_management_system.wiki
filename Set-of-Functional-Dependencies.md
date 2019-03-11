@@ -1,1 +1,1 @@
-![PrestageDB2](https://github.com/tasneem96/restaurant_management_system/blob/master/IMG_20190311_143545.jpg)
+![PrestageDB2](https://github.com/tasneem96/restaurant_management_system/blob/master/IMG_20190311_143545.jpg)![PrestageDB1](https://github.com/tasneem96/restaurant_management_system/blob/master/IMG_20190311_143535.jpg)
