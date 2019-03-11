@@ -36,6 +36,10 @@
        * Itt is not possible to test the action that allows switching of applications from native to web app and from web 
          app to native<br>
        * There is no support that will allow to run Appium inspector on Microsoft windows<br>
+
+
+<li><h2>UI Automator</h2></li>
+<p> This tool has been recently elaborated by Google. It supports Android versions beginning from 4.1. </p>
       <li>Tools for Continuous Integration</li>
     </ul>
   </li>
