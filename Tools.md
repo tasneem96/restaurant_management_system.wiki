@@ -39,8 +39,14 @@
 
 
 <li><h2>UI Automator</h2></li>
-<p> This tool has been recently elaborated by Google. It supports Android versions beginning from 4.1. </p>
-      <li>Tools for Continuous Integration</li>
+<p> This tool has been recently elaborated by Google. It supports Android versions beginning from 4.1. UI Automator is able to interact with all kinds of software products for Android, including system applications. This enables UI Automator to lock and unlock a smartphone or a tablet. </p>
+
+<h5>Advantages</h5>
+       *Rapid feedback on failures.
+       *Early failure detection in the development cycle.
+       *Safer code refactoring, letting you optimize code without worrying about regressions.
+       *Stable development velocity, helping you minimize technical debt.
+      <li>Tools for Continuous Integration for Android</li>
     </ul>
   </li>
 </ul>
