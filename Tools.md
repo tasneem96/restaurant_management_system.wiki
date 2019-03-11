@@ -50,6 +50,15 @@
        *False sense of quality<br>
        *Not reliable.<br>
        *Automation is not testing<br>
+<li><h2>Kobiton</h2></li>
+<p>Kobiton gives users full control of real mobile devices during manual testing with support for multi-touch gestures, orientation and GPS simulations, camera and speaker control and device connection management. </p>
+<h5>Advantages</h5>
+       *The latest real, cloud-based devices and configurations<br>
+        *Centralized testing history and data logs for increased collaboration<br>
+        *Internal Device Lab Management to more effectively utilizes internal devices<br>
+        *Support for Appium 1.6.4<br>
+        *Simplified user experience to streamline test sessions<br>
+        *Easy to try with Free Trial – no credit card required<br>
 
       <li>Tools for Continuous Integration for Android</li>
     </ul>
