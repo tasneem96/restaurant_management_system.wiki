@@ -4,3 +4,5 @@
 ![login](https://github.com/tasneem96/restaurant_management_system/blob/master/login.jpg)
 ## Home Delivery::
 ![home delivery](https://github.com/tasneem96/restaurant_management_system/blob/master/home%20delivery.jpg)
+## Food Review::
+https://github.com/tasneem96/restaurant_management_system/blob/master/food%20review.jpg
