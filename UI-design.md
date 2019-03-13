@@ -1,4 +1,4 @@
-* [discount](https://github.com/tasneem96/restaurant_management_system/blob/master/disc.jpg)
+
 * [Search Item](https://github.com/tasneem96/restaurant_management_system/blob/master/IMG_20190311_230320.jpg)
 * [Reservation](https://github.com/tasneem96/restaurant_management_system/blob/master/IMG_20190313_143814.jpg)
 * [Login](https://github.com/tasneem96/restaurant_management_system/blob/master/login.jpg)
@@ -8,5 +8,6 @@
 * [Payment](https://github.com/tasneem96/restaurant_management_system/blob/master/payment.jpg)
 * [Money Return](https://github.com/tasneem96/restaurant_management_system/blob/master/money%20return.jpg)
 * [Feedback & Complian](https://github.com/tasneem96/restaurant_management_system/blob/master/Feedback%20%26%20Complain.jpg)
-* [direction](https://github.com/tasneem96/restaurant_management_system/blob/master/getdir.jpg)
-* [find nearest point](https://github.com/tasneem96/restaurant_management_system/blob/master/find%20nearest%20point.jpg)
+* [Direction](https://github.com/tasneem96/restaurant_management_system/blob/master/getdir.jpg)
+* [Find nearest point](https://github.com/tasneem96/restaurant_management_system/blob/master/find%20nearest%20point.jpg)
+* [Discount](https://github.com/tasneem96/restaurant_management_system/blob/master/disc.jpg)
