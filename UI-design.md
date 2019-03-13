@@ -1,7 +1,7 @@
 
 * [Search Item](https://github.com/tasneem96/restaurant_management_system/blob/master/Resources/Images/UI_Design/Feedback_Complain.jpg)
-* [Reservation](https://github.com/tasneem96/restaurant_management_system/blob/master/IMG_20190313_143814.jpg)
-* [Login](https://github.com/tasneem96/restaurant_management_system/blob/master/login.jpg)
+* [Reservation](https://github.com/tasneem96/restaurant_management_system/blob/master/Resources/Images/UI_Design/Reservation.jpg)
+* [Login](https://github.com/tasneem96/restaurant_management_system/blob/master/Resources/Images/UI_Design/Search_Item.jpg)
 * [Home Delivery](https://github.com/tasneem96/restaurant_management_system/blob/master/home%20delivery.jpg)
 * [Food Review](https://github.com/tasneem96/restaurant_management_system/blob/master/food%20review.jpg)
 * [Top User](https://github.com/tasneem96/restaurant_management_system/blob/master/top%20user.jpg)
