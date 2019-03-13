@@ -1,9 +1,4 @@
-<ul>
-  <li><h2><b>Unit Testing Tools</b></h2>
-    <ul>
-      <li>Tools for mobile application</li>
-      <h4><i>Robotium</h4>
-       <h5>Advantages</h5>
+
        * With minimum knowledge of project powerful test cases can be created<br>
        * It handles multiple Android activities automatically<br>
        * It needs minimal time to create solid test cases<br>
