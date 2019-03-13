@@ -10,4 +10,4 @@
 * [Feedback & Complian](https://github.com/tasneem96/restaurant_management_system/blob/master/Feedback%20%26%20Complain.jpg)
 * [Direction](https://github.com/tasneem96/restaurant_management_system/blob/master/getdir.jpg)
 * [Find Nearest Point](https://github.com/tasneem96/restaurant_management_system/blob/master/find%20nearest%20point.jpg)
-* [Discount](https://github.com/tasneem96/restaurant_management_system/blob/master/disc.jpg)
+* [Discount](https://github.com/tasneem96/restaurant_management_system/blob/master/Resources/Images/UI_Design/disc.jpg)
