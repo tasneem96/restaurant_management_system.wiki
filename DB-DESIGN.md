@@ -1,1 +1,1 @@
-![](https://github.com/tasneem96/restaurant_management_system)
+![DB Design](https://github.com/tasneem96/restaurant_management_system/blob/master/Resources/DB_Design/dbdesign.jpg)
