@@ -1,7 +1,9 @@
 ## Team makeup 
-Ans:: Team Manager: Tanzim Mahfuz
-Team member1: Tasneem Farhana
-Team member2: Qudrat-A-Elahee
+Ans:: 
+Team Manager: Tanzim Mahfuz, Roll:32 <br>
+Product Owner: Tasneem Farhana, Roll:11 <br>
+Scrum Master: Diba Afroze, Roll:17 <br> 
+Team member: Qudrat-A-Elahee, Roll:34
 
 
 ## Communication plan 
