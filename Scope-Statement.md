@@ -1,0 +1,1 @@
+[Scope Statement](https://github.com/tasneem96/restaurant_management_system/blob/master/Scope%20Statement.docx)
