@@ -1,1 +1,1 @@
-[https://github.com/tasneem96/restaurant_management_system/blob/master/Meeting-1.docx](Meeting-1)
+https://github.com/tasneem96/restaurant_management_system/blob/master/Meetings/Meeting-1.docx
