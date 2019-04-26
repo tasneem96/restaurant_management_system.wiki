@@ -1,1 +1,1 @@
-https://github.com/tasneem96/restaurant_management_system/blob/master/Meeting-2.docx
+https://github.com/tasneem96/restaurant_management_system/blob/master/Meetings/Meeting-2.docx
